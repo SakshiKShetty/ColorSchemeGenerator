@@ -1,0 +1,29 @@
+html, body {
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+}
+h1{text-align: center;}
+#show{
+    height:120px; 
+    display:flex;
+    align-items:center;
+    flex-direction: column;
+    justify-content:center;
+    font-weight:bold;
+    border-radius:6px;
+    margin:20px;
+}
+h1{
+    text-decoration: underline;
+    color: blue;
+}
+button{
+    border:none;
+    border-radius: 3px;
+    background-color: bisque;
+    padding: 10px;
+}
